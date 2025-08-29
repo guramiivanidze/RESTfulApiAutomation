@@ -1,0 +1,10 @@
+com/example/restapi/models/Authentication.class
+com/example/restapi/models/Resource.class
+com/example/restapi/runners/RegressionTestRunner.class
+com/example/restapi/runners/SmokeTestRunner.class
+com/example/restapi/models/User.class
+com/example/restapi/runners/TestRunner.class
+com/example/restapi/utils/ApiClient.class
+com/example/restapi/utils/ResponseValidator.class
+com/example/restapi/stepdefinitions/ResourceStepDefinitions.class
+com/example/restapi/stepdefinitions/UserStepDefinitions.class
